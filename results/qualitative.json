@@ -1,0 +1,44 @@
+[
+  {
+    "i": 3,
+    "ticket": "Cho minh hoi, minh dat binh giu nhiet ma don VN804124. Chua thay tien.",
+    "ft_score": 0.75,
+    "ft_pred": "{\"intent\": \"hoan_tien\", \"urgency\": \"trung_binh\", \"product\": \"binh giu nhiet\", \"sentiment\": ...",
+    "note": "Mot trong cac ca te nhat cua fine-tune trong smoke run; du doan bi cat/khong hoan hao."
+  },
+  {
+    "i": 5,
+    "ticket": "Shop oi, minh dat noi chien khong dau ma don DH249548. Thieu phu kien.",
+    "ft_score": 0.75,
+    "ft_pred": "{\"intent\": \"san_pham_loi\", \"urgency\": \"trung_binh\", \"product\": \"noi chien khong dau\", \"sentiment\": ...",
+    "note": "Mot trong cac ca te nhat; output dung nhieu truong nhung chua dat tuyet doi."
+  },
+  {
+    "i": 0,
+    "ticket": "Cho minh hoi, minh dat chuot khong day ma don VN232232. Cho toi tra lai.",
+    "ft_score": 1.0,
+    "ft_pred": "{\"intent\": \"doi_tra\", \"urgency\": \"cao\", \"product\": \"chuot khong day\", \"sentiment\": \"tich_c...\"",
+    "note": "Fine-tune dat diem target day du tren mau nay."
+  },
+  {
+    "i": 4,
+    "ticket": "Cho minh hoi, minh dat den ban LED ma don VN339109. Vo khi nhan. Gap.",
+    "ft_score": 1.0,
+    "ft_pred": "{\"intent\": \"san_pham_loi\", \"urgency\": \"cao\", \"product\": \"den ban LED\", \"sentiment\": \"trung...\"",
+    "note": "Ca tot: intent va urgency ro, model tra JSON dung format."
+  },
+  {
+    "i": 6,
+    "ticket": "Xin chao, minh dat balo laptop ma don DH863123. Doi size. Hoi cho biet.",
+    "ft_score": 1.0,
+    "ft_pred": "{\"intent\": \"doi_tra\", \"urgency\": \"thap\", \"product\": \"balo laptop\", \"sentiment\": \"tieu_cuc\"...",
+    "note": "Ca tot: fine-tune giu dung schema va nhan dien dung product."
+  },
+  {
+    "i": 7,
+    "ticket": "Alo shop, minh dat may xay sinh to ma don OD126693. Muon doi. Da 3 ngay.",
+    "ft_score": 1.0,
+    "ft_pred": "{\"intent\": \"doi_tra\", \"urgency\": \"trung_binh\", \"product\": \"may xay sinh to\", \"sentiment\": ...",
+    "note": "Ca tot: target score 1.0 trong smoke run."
+  }
+]
